@@ -18,11 +18,11 @@ public class MethodReference {
         consumer.accept("Vrajesh Vaghasiya");
 
         /* Instance method (class) */
-        Comparator<String> comp = String::compareTo;
-        List<String> list = Arrays.asList("b", "a", "c");
-        list.sort(comp);
+        Function<String, String> upperCaseFunc = String::toUpperCase;
+        List<String> list = Arrays.asList("a", "b", "c");
+        List<String> upperCaseList = list.stream().map(upperCaseFunc).toList();
 
-        list.forEach(System.out::println);
+        System.out.println(upperCaseList);
 
         /* Constructor reference */
         Supplier<List<Integer>> supplierOfArray = ArrayList::new;

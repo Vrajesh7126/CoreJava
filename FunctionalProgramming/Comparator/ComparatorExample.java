@@ -15,8 +15,6 @@ public class ComparatorExample {
         List<Integer> list = Arrays.asList(2, 5, 3, 4, 1);
         list.sort(comp);
 
-        for (int num : list) {
-            System.out.println(num);
-        }
+        System.out.println(list);
     }
 }
